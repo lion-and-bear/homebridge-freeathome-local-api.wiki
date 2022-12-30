@@ -1,10 +1,8 @@
-# Retrieving the Configuration for a device from the System Access Point
-
-## The Terminal Way
+# The Terminal Way
 
 The quickest way to get the configuration for a device is to retrieve it with a HTTP Request to the System Access Point.
 
-### Using cURL
+## Using cURL
 
 cURL is a very common tool for creating HTTP request that's available on macOS, almost any Linux distribution and even included in PowerShell Core.
 
@@ -19,14 +17,14 @@ curl -X GET \
 
 The script retrieves the JSON-encoded configuration for the specified device and saves the configuration to the `config.json` file in the directory from which you are sending the command.
 
-### Using wget
+## Using wget
 
 Coming soon!
 
-### Using Invoke-WebRequest
+## Using Invoke-WebRequest
 
 Coming soon!
 
-## Using the System Access Point Swagger UI
+# Using the System Access Point Swagger UI
 
-Coming Soon
+Coming Soon!
