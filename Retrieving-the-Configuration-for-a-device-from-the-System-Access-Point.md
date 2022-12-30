@@ -1,6 +1,6 @@
 # The Terminal Way
 
-The quickest way to get the configuration for a device is to retrieve it with a HTTP Request to the System Access Point.
+The quickest way to get the configuration for a device is to retrieve it with a HTTP Request to the System Access Point. All you need is a terminal and one of the tools below.
 
 ## Using cURL
 
