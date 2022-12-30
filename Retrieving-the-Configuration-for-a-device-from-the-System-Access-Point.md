@@ -19,7 +19,13 @@ The script retrieves the JSON-encoded configuration for the specified device and
 
 ## Using wget
 
-Coming soon!
+In the script below, please replace `<SYSAP IP OR HOSTNAME>`, `<DEVICE ID>`, `<LOCAL API USER ID>` and `<PASSWORD>` with the values for your environment.
+
+~~~shell
+wget --header "Authorization: Basic `echo -n <LOCAL API USER ID>:<PASSWORD> | base64`" http://<SYSAP IP OR HOSTNAME>/fhapi/v1/api/rest/device/00000000-0000-0000-0000-000000000000/<DEVICE ID>-O config.json
+~~~
+
+The script retrieves the JSON-encoded configuration for the specified device and saves the configuration to the `config.json` file in the directory from which you are sending the command.
 
 ## Using Invoke-WebRequest
 
