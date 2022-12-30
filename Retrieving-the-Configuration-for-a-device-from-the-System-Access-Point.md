@@ -1,6 +1,6 @@
 # The Terminal Way
 
-The quickest way to get the configuration for a device is to retrieve it with a HTTP Request to the System Access Point. All you need is a terminal and one of the tools below.
+The quickest way to get the configuration for a device is to retrieve it with a HTTP Request to the System Access Point. All you need is a terminal and one of the tools below. Please note that all of the commands outlined below will cause your credentials to appear in the command history of the shell you are using. This might pose a security risk. You should not use them on a public computer and consider to clear your command history when you're done.
 
 ## Using cURL
 
@@ -32,7 +32,13 @@ The script retrieves the JSON-encoded configuration for the specified device and
 
 ## Using Invoke-WebRequest
 
-Coming soon!
+If you're using Windows you can also use the `Invoke-WebRequest` cmdlet in PowerShell. In the script below, please replace `<SYSAP IP OR HOSTNAME>`, `<DEVICE ID>`, `<LOCAL API USER ID>` and `<PASSWORD>` with the values for your environment.
+
+~~~powershell
+Invoke-WebRequest -Uri 'http://<SYSAP IP OR HOSTNAME>/fhapi/v1/api/rest/device/00000000-0000-0000-0000-000000000000/<DEVICE ID>' -Headers @{ Authorization = "Basic "+ [System.Convert]::ToBase64String([System.Text.Encoding]::ASCII.GetBytes("<LOCAL API USER ID>:<PASSWORD>")) } -OutFile config.json
+~~~
+
+The script retrieves the JSON-encoded configuration for the specified device and saves the configuration to the `config.json` file in the directory from which you are sending the command.
 
 # Using the System Access Point Swagger UI
 
