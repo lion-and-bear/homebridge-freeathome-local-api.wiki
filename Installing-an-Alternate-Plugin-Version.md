@@ -12,6 +12,9 @@ Execute the following steps to install an alternate plugin version
 <img width="413" alt="image" src="https://user-images.githubusercontent.com/44918997/210180078-25ce26cd-f790-4d9f-88f9-0e23b6f7572e.png">
 1. When you have selected a target version, click the `Install` button to install it. If the installed version is tagged, Homebridge will offer updates for the selected tag in the future.
 ![image](https://user-images.githubusercontent.com/44918997/210180154-9efc6697-52fb-4a9d-a7ca-22828f4e66c2.png)
+1. When Homebridge is done installing the new version, click the `Restart` button to restart the Homebridge service and apply the update.
+
+![image](https://user-images.githubusercontent.com/44918997/210180377-e1efd7be-1800-40f1-a8c7-ac53e87d9732.png)
 
 ## Disclaimer
 
